@@ -1,5 +1,5 @@
 {
-  "name": "@brickhouse-tech/union-value",
+  "name": "@znemz/union-value",
   "description": "Set an array of unique values as the property of an object. Supports setting deeply nested properties using using object-paths/dot notation.",
   "version": "2.0.5",
   "homepage": "https://github.com/brickhouse-tech/union-value",
