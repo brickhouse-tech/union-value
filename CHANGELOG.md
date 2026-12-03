@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.0.7](https://github.com/brickhouse-tech/union-value/compare/v2.0.6...v2.0.7) (2026-12-03)
+
 ## [2.0.6](https://github.com/brickhouse-tech/union-value/compare/v2.0.5...v2.0.6) (2026-12-01)
 
 ### Bug Fixes
