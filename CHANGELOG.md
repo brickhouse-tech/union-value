@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.0.10](https://github.com/brickhouse-tech/union-value/compare/v2.0.9...v2.0.10) (2026-12-21)
+
+### Bug Fixes
+
+* **deps:** resolve minimatch alerts introduced by the mocha 11 bump ([ad69833](https://github.com/brickhouse-tech/union-value/commit/ad69833420a38b7655fdbcf23b0bdeb1984d0c67))
+
 ## [2.0.9](https://github.com/brickhouse-tech/union-value/compare/v2.0.8...v2.0.9) (2026-12-21)
 
 ## [2.0.8](https://github.com/brickhouse-tech/union-value/compare/v2.0.7...v2.0.8) (2026-12-05)
